@@ -20,7 +20,7 @@ The palette features muted teals and cyans for the primary interface, with warm 
 ## Installation
 
 ```bash
-omarchy theme install https://github.com/YOUR_USERNAME/shadow-moses-computer-room
+omarchy theme install https://github.com/kn-src/omarchy-shadow-moses-computer-room-theme
 ```
 
 Or copy manually to `~/.config/omarchy/themes/shadow-moses-computer-room/`
