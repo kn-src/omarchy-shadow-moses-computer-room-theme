@@ -1,6 +1,6 @@
 # Shadow Moses Computer Room
 
-A dark Omarchy theme inspired by the iconic PC/Computer Room from Shadow Moses Island in Metal Gear Solid (1998).
+A dark Omarchy theme inspired by the iconic Computer Room from Shadow Moses Island in Metal Gear Solid (1998).
 
 ![Preview](preview.png)
 
@@ -30,7 +30,3 @@ Or copy manually to `~/.config/omarchy/themes/shadow-moses-computer-room/`
 ```bash
 omarchy theme set "Shadow Moses Computer Room"
 ```
-
-## License
-
-MIT
