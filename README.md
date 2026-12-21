@@ -1,15 +1,8 @@
-# Omarchy Shadow Moses Computer Room Theme
+# Shadow Moses Computer Room
 
-A dark Omarchy theme inspired by the Computer Room from Shadow Moses Island in Metal Gear Solid (1998).
+Inspired by the Computer Room from Shadow Moses Island in Metal Gear Solid (1998).
 
 ![Preview](preview.png)
-
-## Color Palette
-
-- **Mode**: Dark
-- **Accent**: `#68d8e8` (Cyan terminal glow)
-- **Background**: `#0e2226` (Deep teal darkness)
-- **Foreground**: `#d6ecee` (Soft terminal text)
 
 ## Installation
 
